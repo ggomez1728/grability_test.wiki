@@ -1,1 +1,1 @@
-prueba
+Desarrollado por Germán Gómez
